@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Artisan Hub - Local Crafts Showcase</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Artisan Hub</div>
+        <nav>
+            <a href="#featured-story">Stories</a>
+            <a href="#marketplace">Marketplace</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Unveil the Hands That Create</h2>
+        <p>Connecting local artisans directly to the world. Every piece tells a story.</p>
+        <button onclick="document.getElementById('marketplace').scrollIntoView({ behavior: 'smooth' });">Explore Crafts</button>
+    </section>
+
+    <section id="featured-story" class="artisan-story">
+        <h3>Featured Artisan: Maya Devi, The Master Weaver</h3>
+        <div class="story-content">
+            <img src="artisan-maya.jpg" alt="Image of Artisan Maya Devi working" class="artisan-photo">
+            <p>Maya Devi has been practicing the art of 'Khesh' weaving for over fifty years, a skill passed down through three generations. Her work transforms discarded saris into beautiful, vibrant rugs. Due to middlemen, her passion often struggles to become her living. The Artisan Hub gives her work the global platform it deserves, ensuring fair compensation for every knot and thread. **Support her legacy today.**</p>
+        </div>
+    </section>
+
+    <section id="marketplace" class="marketplace">
+        <h2>The Marketplace</h2>
+        <div class="controls">
+            <input type="text" id="product-search" placeholder="Search by name or material (e.g., 'Pottery', 'Silk')">
+            <select id="category-filter">
+                <option value="all">All Crafts</option>
+                <option value="Pottery">Pottery</option>
+                <option value="Weaving">Weaving</option>
+                <option value="Jewelry">Jewelry</option>
+                <option value="Woodwork">Woodwork</option>
+            </select>
+        </div>
+        
+        <div id="product-grid" class="product-grid">
+            </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Artisan Hub. Empowering local communities.</p>
+    </footer>
+
+    <div id="quick-view-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modal-image" src="" alt="Product Image">
+            <h4 id="modal-name"></h4>
+            <p id="modal-description"></p>
+            <p class="modal-price" id="modal-price"></p>
+            <button class="buy-btn">Inquire/Buy Now</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
